@@ -92,7 +92,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/caldos/camarao-int.jpg",
       name: "Camarão internacional",
       dsc: "(500g) Camarões salteados no azeite e manteiga, envolvidos em um cremoso arroz feito no leve molho de requeijão com ervilhas, presunto, queijo e coberto com batata palha e queijo.",
-      price: 60.0,
+      price: 65.0,
     },
   ],
   cappuccinos: [
@@ -101,7 +101,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/cappuccinos/Capuccino-Be-Coffee.jpg",
       name: "Cappuccino Bê Coffee",
       dsc: "(220ml) Cappucino tradicional com adicional de Nutella e marshmallow tostado deixando-o ainda mais saboroso",
-      price: 27.0,
+      price: 28.0,
     },
     {
       id: "Capuccino-doce-de-leite",
@@ -129,7 +129,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/cappuccinos/cappuccino-nutella.png",
       name: "Cappuccino nutella",
       dsc: "(220ml) Cappucino tradicional com adicional de Nutella, deixando o ainda mais saboroso",
-      price: 23.0,
+      price: 25.0,
     },
   ],
   "chocolate-quente": [
@@ -145,7 +145,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/chocolate-quente/chocolatebecoffee.jpg",
       name: "Chocolate Bê coffee Cremoso",
       dsc: "(200ml) Chocolate quente cremoso, com Nutella e marshmallow tostado",
-      price: 27.0,
+      price: 28.0,
     },
   ],
   "bebidas-geladas": [
@@ -154,21 +154,21 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/bebidas-geladas/Cappuccino-Gelado.png",
       name: "Cappuccino Gelado",
       dsc: "(200ml) Uma bebida deliciosa adoçada a base de café, leite em pó, cacau 50% que traz uma nota sutil de chocolate, a canela deixando um toque de especiarias, envolvido ao leite integral e um delicioso sorvete de creme deixando seu sabor, textura aveludada e com muita cremosidade. Coberto por uma leve e doce cobertura do creme do chantilly da casa.",
-      price: 26.0,
+      price: 27.0,
     },
     {
       id: "Frapê",
       img: "/img/cardapio/bebidas-geladas/Frape.jpg",
       name: "Frapê",
       dsc: "(250ml) Criado com uma mistura única de ingredientes de alta qualidade, frutas in natura (morango, amora e frutas vermelhas), leite integral, leite condensado e sorvete trazendo uma textura cremosa e sabor irresistível. Uma taça decorada com calda e com cobertura do creme de chantilly da casa. Uma explosão de frescor, doçura e sabor que encanta",
-      price: 29.0,
+      price: 30.0,
     },
     {
       id: "Soda-italiana",
       img: "/img/cardapio/bebidas-geladas/Soda-italiana.jpg",
       name: "Soda italiana",
       dsc: "(350ml) A soda italiana é uma bebida refrescante, visualmente atraente levemente doce e aromática, que combina água gaseificada com xarope e gelo. Sabores, morango, frutas vermelhas, tangerina, limão siciliano e maça verde.",
-      price: 20.0,
+      price: 21.0,
     },
   ],
   bebidas: [
@@ -237,7 +237,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/salgados/camarao-caravelas.jpg",
       name: "Camarão Caravelas",
       dsc: "(5 unidades) Camarões envolvidos em uma massa feita com um delicioso caldo de camarão e especiarias como cebola, alho e coentro. Acompanha geleia de pimenta, azeite e ou pimenta.",
-      price: 17.0,
+      price: 18.0,
     },
     {
       id: "Coxinha",
@@ -258,7 +258,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/salgados/Empadao-de-Frango.jpg",
       name: "Empadão de Frango",
       dsc: "(Fatia) O clássico empadão é feito com uma massa leve que derrete na boca e um delicioso recheio de frango com especiarias como alho, cebola e açafrão coberto de uma generosa camada de requeijão cremoso",
-      price: 18.5,
+      price: 19.0,
     },
     {
       id: "Bolinhos-de-bacalhau",
@@ -288,14 +288,14 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/tapiocas/Tapioca.jpg",
       name: "Tapioca",
       dsc: "Nossa tradicional tapioca preparada na hora com goma fresca e aquecida na frigideira. Escolha entre nossos deliciosos recheios: Carne seca dessalgada e desfiada, frango desfiado suculento, bacon crocante, queijo minas derretido, requeijão cremoso da casa, banana da terra caramelada ou creme de aipim pastoso.",
-      price: 16.0,
+      price: 18.0,
     },
     {
       id: "Crepioca",
       img: "/img/cardapio/tapiocas/crepioca.jpg",
       name: "Crepioca",
       dsc: "Nossa crepioca é uma excelente alternativa leve para quem busca um café da tarde. Mistura homogênea da goma de tapioca, ovo e uma pitada de sal em uma frigideira com azeite extravirgem. Escolha entre nossos deliciosos recheios: Carne seca dessalgada e desfiada, frango desfiado suculento, bacon crocante, queijo minas derretido, requeijão cremoso da casa, banana da terra caramelada ou creme de aipim pastoso.",
-      price: 16.0,
+      price: 18.0,
     },
   ],
   tortas: [
@@ -311,7 +311,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/tortas/Torta-de-limao.jpg",
       name: "Torta de limão",
       dsc: "(Fatia)Deliciosa massa crocante de biscoito com um mousse de limão que derrete na boca com um gostinho cítrico e coberto por uma generosa camada de creme, leite condensado e leite em pó. Essa torta de leveza e frescor é uma explosão de sabor combinado com uma delicada decoração de raspas de limão.",
-      price: 25.0,
+      price: 26.0,
     },
     {
       id: "Torta-holandesa",
@@ -325,7 +325,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/tortas/tortamaracuja.jpg",
       name: "Torta de maracujá",
       dsc: "(Fatia) Uma crocante massa de biscoitos com um delicioso creme de maracujá coberto por uma generosa camada de creme, leite condensado e leite em pó. E uma camada refrescante e tropical de geleia de maracujá in natura.",
-      price: 26.0,
+      price: 28.0,
     },
   ],
   bolos: [
@@ -334,7 +334,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/bolos/Chocolatudo.jpg",
       name: "Chocolatudo",
       dsc: "(Fatia) Um bolo leve e úmido preparado com cacau 50% e recheio generoso de brigadeiro e uma ganache de creme e chocolate, finalizado com uma deliciosa ganache de chocolate.",
-      price: 28.0,
+      price: 29.0,
     },
     {
       id: "Ninho-com-morango",
@@ -365,7 +365,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/doces/Brownie-com-sorvete.jpg",
       name: "Brownie com sorvete",
       dsc: "O nosso brownie é uma massa cremosa, densa e rica em chocolate. É aquecido e servido quente com uma ganache de chocolate artesanal e uma deliciosa bola de sorvete.",
-      price: 28.0,
+      price: 30.0,
     },
     {
       id: "Porção-mini-churros",
