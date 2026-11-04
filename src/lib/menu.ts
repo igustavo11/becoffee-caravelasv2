@@ -191,7 +191,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/bebidas/Refrigerante-latas.png",
       name: "Refrigerante",
       dsc: "(lata) unidade",
-      price: 7.0,
+      price: 8.0,
     },
     {
       id: "suco",
