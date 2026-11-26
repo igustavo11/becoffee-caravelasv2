@@ -9,6 +9,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import type { MenuItem } from "@/lib/menu";
+import { cn } from "@/lib/utils";
 
 interface MenuModalProps {
   isOpen: boolean;
@@ -23,20 +24,25 @@ export function MenuModal({ isOpen, onClose, item }: MenuModalProps) {
     <Dialog open={isOpen} onOpenChange={onClose}>
       <DialogContent
         showCloseButton={false}
-        className="cardapio-font cardapio-modal"
+        className={cn(
+          "cardapio-font cardapio-modal",
+          !item.img && "cardapio-modal-sem-foto",
+        )}
       >
         <DialogClose className="cardapio-close" aria-label="Fechar">
           &times;
         </DialogClose>
-        <div className="modal-media">
-          <Image
-            src={item.img}
-            alt={item.name}
-            fill
-            className="object-contain"
-            sizes="(max-width: 500px) 80vw, 460px"
-          />
-        </div>
+        {item.img && (
+          <div className="modal-media">
+            <Image
+              src={item.img}
+              alt={item.name}
+              fill
+              className="object-contain"
+              sizes="(max-width: 500px) 80vw, 460px"
+            />
+          </div>
+        )}
         <div className="modal-body">
           <span className="num-produto num-modal">{item.num}</span>
           <DialogTitle className="modal-name">{item.name}</DialogTitle>

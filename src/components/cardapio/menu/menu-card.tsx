@@ -1,5 +1,6 @@
 "use client";
 
+import { Utensils } from "lucide-react";
 import Image from "next/image";
 import type { MenuItem } from "@/lib/menu";
 
@@ -18,7 +19,13 @@ export function MenuCard({ item, onClick }: MenuCardProps) {
       onClick={onClick}
     >
       <span className="img-produto">
-        <Image src={item.img} alt={item.name} fill className="object-cover" />
+        {item.img ? (
+          <Image src={item.img} alt={item.name} fill className="object-cover" />
+        ) : (
+          <span className="img-vazia">
+            <Utensils size={32} aria-hidden="true" />
+          </span>
+        )}
       </span>
       <span className="title-produto text-center mt-4">
         <span className="num-produto">{item.num}</span>

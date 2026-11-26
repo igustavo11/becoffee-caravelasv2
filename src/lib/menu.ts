@@ -1,6 +1,6 @@
 export interface MenuItem {
   id: string;
-  img: string;
+  img?: string;
   name: string;
   dsc: string;
   price: number;
@@ -93,6 +93,13 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       name: "Camarão internacional",
       dsc: "(500g) Camarões salteados no azeite e manteiga, envolvidos em um cremoso arroz feito no leve molho de requeijão com ervilhas, presunto, queijo e coberto com batata palha e queijo.",
       price: 65.0,
+    },
+    {
+      id: "baiao-de-dois",
+      name: "Baião de Dois",
+      dsc: "Baião de Dois, um clássico nordestino de uma combinação irresistível de arroz soltinho cozido e feijão fradinho refogados na manteiga de garrafa, na cebola e alho, com carne seca em cubinhos, bacon crocante, linguiça paio. Servido bem quente com queijo coalho tostado regado com coentro fresco. Acompanha um vinagrete bem picadinho e uma farofa com manteiga de garrafa.",
+      price: 60.0,
+      num: "045",
     },
   ],
   cappuccinos: [
@@ -191,7 +198,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       img: "/img/cardapio/bebidas/Refrigerante-latas.png",
       name: "Refrigerante",
       dsc: "(lata) unidade",
-      price: 8.0,
+      price: 9.0,
     },
     {
       id: "suco",
@@ -250,7 +257,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       id: "Cuzcuz-de-milho",
       img: "/img/cardapio/salgados/Cuzcuz-de-milho.jpg",
       name: "Cuzcuz de milho",
-      dsc: "Nosso cuscuz de milho é um prato saudável e reconfortante, preparado com farinha flocada previamente hidratada com água e cozida sobre calor. Escolha entre nossos deliciosos recheios: Carne seca dessalgada e desfiada, frango desfiado suculento, bacon crocante, queijo minas derretido, requeijão cremoso da casa, banana da terra caramelada ou creme de aipim pastoso.",
+      dsc: "Nosso cuscuz de milho é um prato saudável e reconfortante, preparado com farinha flocada previamente hidratada com água e cozida sobre calor. Escolha entre nossos deliciosos recheios: Carne seca dessalgada e desfiada, frango desfiado suculento, bacon crocante, queijo minas derretido, requeijão cremoso da casa, banana da terra caramelada, creme de aipim pastoso ou ovo.",
       price: 16.0,
     },
     {
@@ -287,14 +294,14 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
       id: "Tapioca",
       img: "/img/cardapio/tapiocas/Tapioca.jpg",
       name: "Tapioca",
-      dsc: "Nossa tradicional tapioca preparada na hora com goma fresca e aquecida na frigideira. Escolha entre nossos deliciosos recheios: Carne seca dessalgada e desfiada, frango desfiado suculento, bacon crocante, queijo minas derretido, requeijão cremoso da casa, banana da terra caramelada ou creme de aipim pastoso.",
+      dsc: "Nossa tradicional tapioca preparada na hora com goma fresca e aquecida na frigideira. Escolha entre nossos deliciosos recheios: Carne seca dessalgada e desfiada, frango desfiado suculento, bacon crocante, queijo minas derretido, requeijão cremoso da casa, banana da terra caramelada, creme de aipim pastoso ou ovo.",
       price: 18.0,
     },
     {
       id: "Crepioca",
       img: "/img/cardapio/tapiocas/crepioca.jpg",
       name: "Crepioca",
-      dsc: "Nossa crepioca é uma excelente alternativa leve para quem busca um café da tarde. Mistura homogênea da goma de tapioca, ovo e uma pitada de sal em uma frigideira com azeite extravirgem. Escolha entre nossos deliciosos recheios: Carne seca dessalgada e desfiada, frango desfiado suculento, bacon crocante, queijo minas derretido, requeijão cremoso da casa, banana da terra caramelada ou creme de aipim pastoso.",
+      dsc: "Nossa crepioca é uma excelente alternativa leve para quem busca um café da tarde. Mistura homogênea da goma de tapioca, ovo e uma pitada de sal em uma frigideira com azeite extravirgem. Escolha entre nossos deliciosos recheios: Carne seca dessalgada e desfiada, frango desfiado suculento, bacon crocante, queijo minas derretido, requeijão cremoso da casa, banana da terra caramelada, creme de aipim pastoso ou ovo.",
       price: 18.0,
     },
   ],

@@ -372,6 +372,16 @@ b {
   border-radius: 11px;
 }
 
+#cardapio .card-item .img-vazia {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff8eb;
+  color: #163e38;
+}
+
 .num-produto {
   display: inline-block;
   background-color: #163e38;
@@ -618,4 +628,16 @@ b {
   .cardapio-modal .modal-desc {
     font-size: 16px;
   }
+}
+
+/* Produto sem foto: o modal acompanha a altura do texto */
+.cardapio-modal.cardapio-modal-sem-foto {
+  height: auto;
+  max-height: 88dvh;
+}
+
+.cardapio-modal-sem-foto .modal-body {
+  flex: 0 1 auto;
+  max-height: 100%;
+  margin-top: 32px;
 }
