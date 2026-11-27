@@ -96,6 +96,7 @@ const MENU_SEED: Record<string, MenuSeedItem[]> = {
     },
     {
       id: "baiao-de-dois",
+      img: "/img/cardapio/caldos/baiao-de-dois.jpg",
       name: "Baião de Dois",
       dsc: "Baião de Dois, um clássico nordestino de uma combinação irresistível de arroz soltinho cozido e feijão fradinho refogados na manteiga de garrafa, na cebola e alho, com carne seca em cubinhos, bacon crocante, linguiça paio. Servido bem quente com queijo coalho tostado regado com coentro fresco. Acompanha um vinagrete bem picadinho e uma farofa com manteiga de garrafa.",
       price: 60.0,
